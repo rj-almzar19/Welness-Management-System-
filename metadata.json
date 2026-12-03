@@ -1,0 +1,6 @@
+{
+  "name": "SLSU Wellness",
+  "description": "SLSU Student Wellness Management System for BMI Assessment, Wellness Passport generation, Participant History, and System Statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
